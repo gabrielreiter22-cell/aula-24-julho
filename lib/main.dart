@@ -238,8 +238,9 @@ class _StatCard extends StatelessWidget {
     );
   }
 }
-//aushiu
 
+//aushiu
+//teste
 // SettingsPage now provides only the page body (no Scaffold/bottom nav)
 class SettingsPage extends StatelessWidget {
   const SettingsPage({super.key});
